@@ -1,0 +1,15 @@
+# Python 3.8+ standard library covers most of the project (tkinter,
+# socket, sqlite3, json, threading, urllib — no install needed for those,
+# including routing.py's calls to OSRM / Overpass / Nominatim).
+#
+# The live map view (sender.py and hospital_dashboard.py) needs one
+# third-party package:
+tkintermapview>=1.29
+
+# tkintermapview pulls in Pillow automatically. It downloads OpenStreetMap
+# map tiles over the internet the first time a map is shown (tiles are then
+# cached locally). If you don't have internet access, the dashboards still
+# run, but the map panel shows an "install/offline" notice instead of
+# tiles, and the road-routing / traffic-signal simulation in sender.py
+# (which also needs internet, for OSRM/Overpass/Nominatim) is skipped —
+# the alert itself still sends normally either way.

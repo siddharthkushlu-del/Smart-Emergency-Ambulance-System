@@ -1,0 +1,37 @@
+{
+  "updated": "2026-11-01 20:24:00",
+  "hospitals": [
+    {
+      "id": "SSGH",
+      "name": "SSG Hospital (Civil)",
+      "lat": 22.3039,
+      "lon": 73.1758,
+      "port": 5011,
+      "connected": true,
+      "beds": 10,
+      "listed_beds": null,
+      "facilities": [
+        "Live bed dashboard",
+        "Emergency routing"
+      ],
+      "source": "Project hospital registry",
+      "distance_km": 2.6419441447581002
+    },
+    {
+      "id": "BAPS",
+      "name": "BAPS Pramukh Swami Hospital",
+      "lat": 22.2937,
+      "lon": 73.2021,
+      "port": 5012,
+      "connected": true,
+      "beds": 10,
+      "listed_beds": null,
+      "facilities": [
+        "Live bed dashboard",
+        "Emergency routing"
+      ],
+      "source": "Project hospital registry",
+      "distance_km": 4.525712305949128
+    }
+  ]
+}

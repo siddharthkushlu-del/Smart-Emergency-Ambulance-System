@@ -1,0 +1,625 @@
+[
+    {
+        "ambulance_id": "1234",
+        "driver_name": "Sai",
+        "location": "Alkapuri, Vadodara",
+        "destination": "Parul Sevashram Hospital",
+        "emergency_level": "High",
+        "timestamp": "2026-09-26 00:44:01",
+        "latitude": "22.33744",
+        "longitude": "73.15148",
+        "hospital_id": "SEVASRAM",
+        "hospital_name": "Parul Sevashram Hospital"
+    },
+    {
+        "ambulance_id": "1234",
+        "driver_name": "Sai",
+        "location": "Alkapuri, Vadodara",
+        "destination": "Parul Sevashram Hospital",
+        "emergency_level": "High",
+        "timestamp": "2026-09-26 03:34:44",
+        "type": "alert",
+        "latitude": "22.77925",
+        "longitude": "72.99200",
+        "hospital_id": "SEVASRAM",
+        "hospital_name": "Parul Sevashram Hospital"
+    },
+    {
+        "ambulance_id": "1234",
+        "driver_name": "Sai",
+        "location": "Alkapuri, Vadodara",
+        "destination": "SVIMS Hospital, Tirupati",
+        "emergency_level": "High",
+        "timestamp": "2026-09-26 03:36:24",
+        "type": "alert",
+        "latitude": "26.09065",
+        "longitude": "75.34930",
+        "hospital_id": "SVIMS",
+        "hospital_name": "SVIMS Hospital, Tirupati"
+    },
+    {
+        "ambulance_id": "1234",
+        "driver_name": "sai",
+        "location": "Alkapuri, Vadodara",
+        "destination": "Parul Sevashram Hospital",
+        "emergency_level": "High",
+        "timestamp": "2026-09-29 10:03:50",
+        "type": "alert",
+        "latitude": "22.33601",
+        "longitude": "73.14770",
+        "hospital_id": "SEVASRAM",
+        "hospital_name": "Parul Sevashram Hospital"
+    },
+    {
+        "ambulance_id": "1234",
+        "driver_name": "sai",
+        "location": "Alkapuri, Vadodara",
+        "destination": "Parul Sevashram Hospital",
+        "emergency_level": "High",
+        "timestamp": "2026-09-29 10:04:00",
+        "type": "alert",
+        "latitude": "22.30996",
+        "longitude": "73.13568",
+        "hospital_id": "SEVASRAM",
+        "hospital_name": "Parul Sevashram Hospital"
+    },
+    {
+        "ambulance_id": "1234",
+        "driver_name": "sai",
+        "location": "Alkapuri, Vadodara",
+        "destination": "Parul Sevashram Hospital",
+        "emergency_level": "High",
+        "timestamp": "2026-09-29 10:29:16",
+        "type": "alert",
+        "latitude": "22.31219",
+        "longitude": "73.17053",
+        "hospital_id": "SEVASRAM",
+        "hospital_name": "Parul Sevashram Hospital"
+    },
+    {
+        "ambulance_id": "1234",
+        "driver_name": "sai",
+        "location": "Alkapuri, Vadodara",
+        "destination": "Parul Sevashram Hospital",
+        "emergency_level": "High",
+        "timestamp": "2026-09-29 11:02:42",
+        "type": "alert",
+        "latitude": "22.30774",
+        "longitude": "73.17396",
+        "hospital_id": "SEVASRAM",
+        "hospital_name": "Parul Sevashram Hospital"
+    },
+    {
+        "ambulance_id": "1234",
+        "driver_name": "sai",
+        "location": "tirupathi",
+        "destination": "SVIMS Hospital, Tirupati",
+        "emergency_level": "High",
+        "timestamp": "2026-09-29 22:58:37",
+        "type": "alert",
+        "latitude": "22.26994",
+        "longitude": "73.25121",
+        "hospital_id": "SVIMS",
+        "hospital_name": "SVIMS Hospital, Tirupati"
+    },
+    {
+        "ambulance_id": "1234",
+        "driver_name": "dfd",
+        "location": "Pullampeta, Tirupati, Andhra Pradesh",
+        "destination": "SVIMS Hospital, Tirupati",
+        "emergency_level": "High",
+        "timestamp": "2026-09-29 23:17:24",
+        "type": "alert",
+        "latitude": "14.06946",
+        "longitude": "79.03041",
+        "hospital_id": "SVIMS",
+        "hospital_name": "SVIMS Hospital, Tirupati"
+    },
+    {
+        "ambulance_id": "12",
+        "driver_name": "dswe",
+        "location": "Karanam Mittoor, Tirupati (Urban), Tirupati",
+        "destination": "SVIMS Hospital, Tirupati",
+        "emergency_level": "High",
+        "timestamp": "2026-09-30 01:17:30",
+        "type": "alert",
+        "latitude": "13.64862",
+        "longitude": "79.45829",
+        "hospital_id": "SVIMS",
+        "hospital_name": "SVIMS Hospital, Tirupati",
+        "hospital_latitude": 13.6499,
+        "hospital_longitude": 79.4192,
+        "signals": []
+    },
+    {
+        "ambulance_id": "12",
+        "driver_name": "dswe",
+        "location": "Mujpur, Vadodara Rural Taluka, Vadodara",
+        "destination": "SSG Hospital (Civil)",
+        "emergency_level": "High",
+        "timestamp": "2026-09-30 01:18:48",
+        "type": "alert",
+        "latitude": "22.31036",
+        "longitude": "73.08974",
+        "hospital_id": "SSGH",
+        "hospital_name": "SSG Hospital (Civil)",
+        "hospital_latitude": 22.3039,
+        "hospital_longitude": 73.1758,
+        "signals": []
+    },
+    {
+        "ambulance_id": "121",
+        "driver_name": "fdzfd",
+        "location": "Vadodara, Vadodara Rural Taluka, Vadodara",
+        "destination": "BAPS Pramukh Swami Hospital",
+        "emergency_level": "High",
+        "timestamp": "2026-09-30 01:19:22",
+        "type": "alert",
+        "latitude": "22.25659",
+        "longitude": "73.12521",
+        "hospital_id": "BAPS",
+        "hospital_name": "BAPS Pramukh Swami Hospital",
+        "hospital_latitude": 22.2937,
+        "hospital_longitude": 73.2021,
+        "signals": [
+            {
+                "lat": 22.267661,
+                "lon": 73.135802,
+                "progress_m": 2487.2892359915154,
+                "name": "Demo Traffic Signal 1",
+                "street": "Simulated junction on route",
+                "ref": "DEMO",
+                "simulated": true
+            },
+            {
+                "lat": 22.275182,
+                "lon": 73.156628,
+                "progress_m": 4832.406350981662,
+                "name": "Demo Traffic Signal 2",
+                "street": "Simulated junction on route",
+                "ref": "DEMO",
+                "simulated": true
+            },
+            {
+                "lat": 22.285673,
+                "lon": 73.171537,
+                "progress_m": 7029.223960514884,
+                "name": "Demo Traffic Signal 3",
+                "street": "Simulated junction on route",
+                "ref": "DEMO",
+                "simulated": true
+            },
+            {
+                "lat": 22.283609,
+                "lon": 73.191695,
+                "progress_m": 9184.796112101341,
+                "name": "Demo Traffic Signal 4",
+                "street": "Simulated junction on route",
+                "ref": "DEMO",
+                "simulated": true
+            }
+        ]
+    },
+    {
+        "ambulance_id": "123",
+        "driver_name": "Sai",
+        "location": "Vadodara, Vadodara Rural Taluka, Vadodara",
+        "destination": "SSG Hospital (Civil)",
+        "emergency_level": "High",
+        "timestamp": "2026-09-30 09:07:44",
+        "type": "alert",
+        "latitude": "22.31282",
+        "longitude": "73.11011",
+        "hospital_id": "SSGH",
+        "hospital_name": "SSG Hospital (Civil)",
+        "hospital_latitude": 22.3039,
+        "hospital_longitude": 73.1758,
+        "signals": [
+            {
+                "lat": 22.309491,
+                "lon": 73.124953,
+                "progress_m": 2152.375052331949,
+                "name": "Demo Traffic Signal 1",
+                "street": "Simulated junction on route",
+                "ref": "DEMO",
+                "simulated": true
+            },
+            {
+                "lat": 22.298793,
+                "lon": 73.13257,
+                "progress_m": 3925.003460463434,
+                "name": "Demo Traffic Signal 2",
+                "street": "Simulated junction on route",
+                "ref": "DEMO",
+                "simulated": true
+            },
+            {
+                "lat": 22.303342,
+                "lon": 73.149,
+                "progress_m": 5777.343711870984,
+                "name": "Demo Traffic Signal 3",
+                "street": "Simulated junction on route",
+                "ref": "DEMO",
+                "simulated": true
+            },
+            {
+                "lat": 22.301907,
+                "lon": 73.165216,
+                "progress_m": 7485.3301255123815,
+                "name": "Demo Traffic Signal 4",
+                "street": "Simulated junction on route",
+                "ref": "DEMO",
+                "simulated": true
+            }
+        ]
+    },
+    {
+        "ambulance_id": "12",
+        "driver_name": "ads",
+        "location": "Syed Ali Chabutra, Aliabad, Ward 48 Shah Ali Banda",
+        "destination": "Medwin Hospital",
+        "emergency_level": "High",
+        "timestamp": "2026-09-30 09:18:42",
+        "type": "alert",
+        "latitude": "17.35034",
+        "longitude": "78.47174",
+        "hospital_id": "OSM_way_417247417",
+        "hospital_name": "Medwin Hospital",
+        "hospital_latitude": 17.3935869,
+        "hospital_longitude": 78.4719415,
+        "signals": [
+            {
+                "lat": 17.3548908,
+                "lon": 78.4732729,
+                "progress_m": 627.1427950901821,
+                "name": "Traffic Signal",
+                "street": "Darul Shifa Road",
+                "ref": "",
+                "simulated": null
+            },
+            {
+                "lat": 17.3686992,
+                "lon": 78.4760695,
+                "progress_m": 3280.38530587281,
+                "name": "Traffic Signal",
+                "street": "uppuguda",
+                "ref": "",
+                "simulated": null
+            }
+        ]
+    },
+    {
+        "ambulance_id": "123",
+        "driver_name": "dfdf",
+        "location": "Vadodara Rural Taluka, Vadodara, Gujarat",
+        "destination": "BAPS Pramukh Swami Hospital",
+        "emergency_level": "High",
+        "timestamp": "2026-10-01 12:59:29",
+        "type": "alert",
+        "latitude": "22.25056",
+        "longitude": "73.19903",
+        "hospital_id": "BAPS",
+        "hospital_name": "BAPS Pramukh Swami Hospital",
+        "hospital_latitude": 22.2937,
+        "hospital_longitude": 73.2021,
+        "signals": [
+            {
+                "lat": 22.260297,
+                "lon": 73.199957,
+                "progress_m": 1327.4219264603144,
+                "name": "Demo Traffic Signal 1",
+                "street": "Simulated junction on route",
+                "ref": "DEMO",
+                "simulated": true
+            },
+            {
+                "lat": 22.270495,
+                "lon": 73.202953,
+                "progress_m": 2518.122071160499,
+                "name": "Demo Traffic Signal 2",
+                "street": "Simulated junction on route",
+                "ref": "DEMO",
+                "simulated": true
+            },
+            {
+                "lat": 22.279296,
+                "lon": 73.197426,
+                "progress_m": 3665.891475892115,
+                "name": "Demo Traffic Signal 3",
+                "street": "Simulated junction on route",
+                "ref": "DEMO",
+                "simulated": true
+            },
+            {
+                "lat": 22.288609,
+                "lon": 73.194217,
+                "progress_m": 4764.022688306156,
+                "name": "Demo Traffic Signal 4",
+                "street": "Simulated junction on route",
+                "ref": "DEMO",
+                "simulated": true
+            }
+        ]
+    },
+    {
+        "ambulance_id": "123",
+        "driver_name": "SAe",
+        "location": "Alkapuri, Vadodara",
+        "destination": "SSG Hospital (Civil)",
+        "emergency_level": "High",
+        "timestamp": "2026-10-24 10:03:28",
+        "type": "alert",
+        "latitude": "22.31060",
+        "longitude": "73.16950",
+        "hospital_id": "SSGH",
+        "hospital_name": "SSG Hospital (Civil)",
+        "hospital_latitude": 22.3039,
+        "hospital_longitude": 73.1758,
+        "signals": [
+            {
+                "lat": 22.31086,
+                "lon": 73.174274,
+                "progress_m": 497.76909043411774,
+                "name": "Demo Traffic Signal 1",
+                "street": "Simulated junction on route",
+                "ref": "DEMO",
+                "simulated": true
+            },
+            {
+                "lat": 22.307548,
+                "lon": 73.173741,
+                "progress_m": 886.1724889716306,
+                "name": "Demo Traffic Signal 2",
+                "street": "Simulated junction on route",
+                "ref": "DEMO",
+                "simulated": true
+            },
+            {
+                "lat": 22.303648,
+                "lon": 73.173246,
+                "progress_m": 1322.8924140876545,
+                "name": "Demo Traffic Signal 3",
+                "street": "Simulated junction on route",
+                "ref": "DEMO",
+                "simulated": true
+            },
+            {
+                "lat": 22.302231,
+                "lon": 73.1749,
+                "progress_m": 1686.453773110366,
+                "name": "Demo Traffic Signal 4",
+                "street": "Simulated junction on route",
+                "ref": "DEMO",
+                "simulated": true
+            }
+        ]
+    },
+    {
+        "ambulance_id": "1234",
+        "driver_name": "nani",
+        "location": "Vadodara, Vadodara Rural Taluka, Vadodara",
+        "destination": "SSG Hospital (Civil)",
+        "emergency_level": "High",
+        "timestamp": "2026-10-24 10:18:04",
+        "type": "alert",
+        "latitude": "22.31251",
+        "longitude": "73.09946",
+        "hospital_id": "SSGH",
+        "hospital_name": "SSG Hospital (Civil)",
+        "hospital_latitude": 22.3039,
+        "hospital_longitude": 73.1758,
+        "signals": [
+            {
+                "lat": 22.318438,
+                "lon": 73.120139,
+                "progress_m": 2392.107188957265,
+                "name": "Demo Traffic Signal 1",
+                "street": "Simulated junction on route",
+                "ref": "DEMO",
+                "simulated": true
+            },
+            {
+                "lat": 22.302261,
+                "lon": 73.127404,
+                "progress_m": 4566.573338332726,
+                "name": "Demo Traffic Signal 2",
+                "street": "Simulated junction on route",
+                "ref": "DEMO",
+                "simulated": true
+            },
+            {
+                "lat": 22.302667,
+                "lon": 73.143035,
+                "progress_m": 6706.042691576031,
+                "name": "Demo Traffic Signal 3",
+                "street": "Simulated junction on route",
+                "ref": "DEMO",
+                "simulated": true
+            },
+            {
+                "lat": 22.302683,
+                "lon": 73.161512,
+                "progress_m": 8640.571919285661,
+                "name": "Demo Traffic Signal 4",
+                "street": "Simulated junction on route",
+                "ref": "DEMO",
+                "simulated": true
+            }
+        ]
+    },
+    {
+        "ambulance_id": "1234",
+        "driver_name": "nani",
+        "location": "Gotri, Vadodara, Vadodara Rural Taluka",
+        "destination": "Namah Orthodontic & Dental Clinic",
+        "emergency_level": "High",
+        "timestamp": "2026-10-24 10:22:06",
+        "type": "alert",
+        "latitude": "22.31107",
+        "longitude": "73.12012",
+        "hospital_id": "OSM_node_9536279861",
+        "hospital_name": "Namah Orthodontic & Dental Clinic",
+        "hospital_latitude": 22.312052,
+        "hospital_longitude": 73.1266739,
+        "signals": [
+            {
+                "lat": 22.309152,
+                "lon": 73.121729,
+                "progress_m": 301.8880800644938,
+                "name": "Demo Traffic Signal 1",
+                "street": "Simulated junction on route",
+                "ref": "DEMO",
+                "simulated": true
+            },
+            {
+                "lat": 22.308618,
+                "lon": 73.125025,
+                "progress_m": 697.2740898947557,
+                "name": "Demo Traffic Signal 2",
+                "street": "Simulated junction on route",
+                "ref": "DEMO",
+                "simulated": true
+            },
+            {
+                "lat": 22.310901,
+                "lon": 73.125255,
+                "progress_m": 998.516097169409,
+                "name": "Demo Traffic Signal 3",
+                "street": "Simulated junction on route",
+                "ref": "DEMO",
+                "simulated": true
+            },
+            {
+                "lat": 22.313296,
+                "lon": 73.124812,
+                "progress_m": 1268.7920369504402,
+                "name": "Demo Traffic Signal 4",
+                "street": "Simulated junction on route",
+                "ref": "DEMO",
+                "simulated": true
+            }
+        ]
+    },
+    {
+        "ambulance_id": "123",
+        "driver_name": "sai",
+        "location": "Bhayli, Vadodara, Vadodara Rural Taluka",
+        "destination": "SSG Hospital (Civil)",
+        "emergency_level": "High",
+        "timestamp": "2026-10-24 10:46:47",
+        "type": "alert",
+        "latitude": "22.30250",
+        "longitude": "73.12985",
+        "hospital_id": "SSGH",
+        "hospital_name": "SSG Hospital (Civil)",
+        "hospital_latitude": 22.3039,
+        "hospital_longitude": 73.1758,
+        "signals": [
+            {
+                "lat": 22.306346,
+                "lon": 73.158487,
+                "progress_m": 612.2948541953589,
+                "name": "Demo Traffic Signal 1",
+                "street": "Simulated junction on route",
+                "ref": "DEMO",
+                "simulated": true
+            },
+            {
+                "lat": 22.304634,
+                "lon": 73.16366,
+                "progress_m": 1178.1856353869289,
+                "name": "Demo Traffic Signal 2",
+                "street": "Simulated junction on route",
+                "ref": "DEMO",
+                "simulated": true
+            },
+            {
+                "lat": 22.302801,
+                "lon": 73.168845,
+                "progress_m": 1753.826399135785,
+                "name": "Demo Traffic Signal 3",
+                "street": "Simulated junction on route",
+                "ref": "DEMO",
+                "simulated": true
+            },
+            {
+                "lat": 22.302064,
+                "lon": 73.173635,
+                "progress_m": 2254.5464890477697,
+                "name": "Demo Traffic Signal 4",
+                "street": "Simulated junction on route",
+                "ref": "DEMO",
+                "simulated": true
+            }
+        ]
+    },
+    {
+        "ambulance_id": "111",
+        "driver_name": "jhhj",
+        "location": "Alkapuri, Vadodara, Vadodara Rural Taluka",
+        "destination": "BAPS Pramukh Swami Hospital",
+        "emergency_level": "High",
+        "timestamp": "2026-11-01 20:16:28",
+        "type": "alert",
+        "latitude": "22.29948",
+        "longitude": "73.16293",
+        "hospital_id": "BAPS",
+        "hospital_name": "BAPS Pramukh Swami Hospital",
+        "hospital_latitude": 22.2937,
+        "hospital_longitude": 73.2021,
+        "signals": []
+    },
+    {
+        "ambulance_id": "111",
+        "driver_name": "sai",
+        "location": "Vadodara Rural Taluka, Vadodara, Gujarat",
+        "destination": "BAPS Pramukh Swami Hospital",
+        "emergency_level": "High",
+        "timestamp": "2026-11-01 20:22:16",
+        "type": "alert",
+        "latitude": "22.32759",
+        "longitude": "73.17774",
+        "hospital_id": "BAPS",
+        "hospital_name": "BAPS Pramukh Swami Hospital",
+        "hospital_latitude": 22.2937,
+        "hospital_longitude": 73.2021,
+        "signals": [
+            {
+                "lat": 22.321455,
+                "lon": 73.185264,
+                "progress_m": 1402.590549861711,
+                "name": "Demo Traffic Signal 1",
+                "street": "Simulated junction on route",
+                "ref": "DEMO",
+                "simulated": true
+            },
+            {
+                "lat": 22.310557,
+                "lon": 73.187995,
+                "progress_m": 2724.314433539036,
+                "name": "Demo Traffic Signal 2",
+                "street": "Simulated junction on route",
+                "ref": "DEMO",
+                "simulated": true
+            },
+            {
+                "lat": 22.301253,
+                "lon": 73.193077,
+                "progress_m": 4010.1365517012255,
+                "name": "Demo Traffic Signal 3",
+                "street": "Simulated junction on route",
+                "ref": "DEMO",
+                "simulated": true
+            },
+            {
+                "lat": 22.292639,
+                "lon": 73.194597,
+                "progress_m": 5169.941089097028,
+                "name": "Demo Traffic Signal 4",
+                "street": "Simulated junction on route",
+                "ref": "DEMO",
+                "simulated": true
+            }
+        ]
+    }
+]

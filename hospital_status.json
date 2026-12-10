@@ -1,0 +1,58 @@
+{
+    "SEVASRAM": {
+        "status": "Full",
+        "beds": 0
+    },
+    "SSGH": {
+        "status": "Available",
+        "beds": 10
+    },
+    "BAPS": {
+        "status": "Available",
+        "beds": 10
+    },
+    "SVIMS": {
+        "status": "Available",
+        "beds": 10
+    },
+    "RUIA": {
+        "status": "Available",
+        "beds": 10
+    },
+    "OSM_node_6768464217": {
+        "status": "Available",
+        "beds": 10
+    },
+    "OSM_node_7866013209": {
+        "status": "Available",
+        "beds": 10
+    },
+    "OSM_node_13718227777": {
+        "status": "Available",
+        "beds": 10
+    },
+    "OSM_node_13517936135": {
+        "status": "Available",
+        "beds": 10
+    },
+    "OSM_node_9536279861": {
+        "status": "Available",
+        "beds": 10
+    },
+    "OSM_node_4423234471": {
+        "status": "Available",
+        "beds": 10
+    },
+    "OSM_node_6968717515": {
+        "status": "Available",
+        "beds": 10
+    },
+    "OSM_node_6822125026": {
+        "status": "Available",
+        "beds": 10
+    },
+    "OSM_way_417247417": {
+        "status": "Available",
+        "beds": 10
+    }
+}
